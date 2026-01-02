@@ -1,0 +1,20 @@
+model_name: all-MiniLM-L6-v2
+similarity_threshold: 0.55
+weights:
+  semantic: 0.20
+  phrase: 0.25
+  institutional: 0.30
+min_sentence_chars: 20
+institutional_markers:
+  - protocol
+  - framework
+  - mechanism
+  - accountability
+  - oversight
+  - due diligence
+  - grievance
+  - safeguard
+  - policy
+  - mandatory
+  - indicator
+  - budget
